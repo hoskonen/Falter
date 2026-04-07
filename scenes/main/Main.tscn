@@ -15,6 +15,6 @@
 
 [node name="Player" parent="PlayerRoot" unique_id=1570287791 instance=ExtResource("2_nha0i")]
 z_index = 5
-position = Vector2(24, 22)
+position = Vector2(24, 24)
 
 [node name="UIRoot" type="Node" parent="." unique_id=1594627922]
