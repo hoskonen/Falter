@@ -1,3 +1,15 @@
 [gd_scene format=3 uid="uid://cg72g4akaie4t"]
 
-[node name="Node2D" type="Node2D" unique_id=1497682851]
+[ext_resource type="PackedScene" uid="uid://biwq2844vxc3w" path="res://scenes/world/PrototypeLevel.tscn" id="1_u1xfj"]
+
+[node name="Main" type="Node2D" unique_id=1497682851]
+
+[node name="SystemsRoot" type="Node" parent="." unique_id=848522060]
+
+[node name="WorldRoot" type="Node" parent="." unique_id=1769150517]
+
+[node name="PrototypeLevel" parent="WorldRoot" unique_id=281802201 instance=ExtResource("1_u1xfj")]
+
+[node name="PlayerRoot" type="Node" parent="." unique_id=1637733061]
+
+[node name="UIRoot" type="Node" parent="." unique_id=1594627922]
